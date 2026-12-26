@@ -1,0 +1,49 @@
+{
+  "id": "covid19-ascertainment-bias",
+  "type": "research",
+  "title": {
+    "fr": "Biais de détection spatialement structuré dans l'incidence déclarée du Covid-19",
+    "en": "Spatially structured ascertainment bias in reported COVID-19 incidence"
+  },
+  "summary": {
+    "fr": "Les comparaisons entre pays des cas de Covid-19 déclarés reflètent-elles la capacité de détection ?",
+    "en": "Do cross-country patterns in reported COVID-19 cases reflect uneven detection?"
+  },
+  "description": {
+    "fr": [
+      "Les différences entre pays dans les cas de Covid-19 déclarés décrivent-elles l'épidémie ou aussi la capacité inégale à l'observer ? L'article estime un modèle de Durbin spatial sur 154 pays, de janvier 2020 à septembre 2022, pour les cas déclarés, les décès déclarés et la surmortalité modélisée.",
+      "Le coefficient du PIB par habitant diffère de 0,71 entre les cas déclarés et la surmortalité (p = 0,002). L'effort de dépistage est spatialement regroupé (I de Moran de 0,453). La surmortalité est modélisée pour la plupart des pays et les associations ne sont pas causales."
+    ],
+    "en": [
+      "Do cross-country differences in reported COVID-19 cases describe the epidemic, or also the uneven capacity to observe it? The article estimates a spatial Durbin model on 154 countries, from January 2020 to September 2022, for reported cases, reported deaths and modelled excess mortality.",
+      "The GDP per capita coefficient differs by 0.71 between reported cases and excess mortality (p = 0.002). Testing effort is spatially clustered (Moran's I of 0.453). Excess mortality is modelled for most countries and the associations are not causal."
+    ]
+  },
+  "methods": [
+    "Spatial Durbin model",
+    "Moran's I"
+  ],
+  "tools": [],
+  "date": "2026",
+  "authors": [
+    "YOUMBI BILLONG Joël"
+  ],
+  "role": {
+    "fr": "Auteur unique de l'article.",
+    "en": "Sole author of the article."
+  },
+  "languages": {
+    "report": [
+      "en"
+    ],
+    "app": []
+  },
+  "links": {
+    "repo": "https://github.com/youms77/covid19-ascertainment-bias",
+    "demo": null,
+    "report_fr": null,
+    "report_en": "https://github.com/youms77/covid19-ascertainment-bias/blob/main/Article_EN.pdf"
+  },
+  "cover": null,
+  "status": "finished"
+}
